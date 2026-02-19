@@ -1,0 +1,4 @@
+# No specific dependencies for this basic setup,
+# but you might add libraries like:
+# Pillow
+# requests
